@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js build output
+.next/
+out/
+build/
+
+# Env & OS files
+.env*.local
+.DS_Store
+Thumbs.db
+npm-debug.log*
